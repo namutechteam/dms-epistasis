@@ -1,0 +1,48 @@
+{
+ "n_rows": 494487,
+ "n_pairs": 1485,
+ "mochi_train_share": 0.8999306351835337,
+ "pairs_seen_by_mochi": 1485,
+ "pairs_unseen": 0,
+ "folds": [
+  {
+   "fold": 1,
+   "n_rows": 98889,
+   "n_pairs": 297,
+   "pairs_seen": 297,
+   "rows_seen": 0.8997057306677183
+  },
+  {
+   "fold": 2,
+   "n_rows": 98902,
+   "n_pairs": 297,
+   "pairs_seen": 297,
+   "rows_seen": 0.9006491274190613
+  },
+  {
+   "fold": 3,
+   "n_rows": 98890,
+   "n_pairs": 297,
+   "pairs_seen": 297,
+   "rows_seen": 0.9005966225098594
+  },
+  {
+   "fold": 4,
+   "n_rows": 98901,
+   "n_pairs": 297,
+   "pairs_seen": 297,
+   "rows_seen": 0.9004054559610115
+  },
+  {
+   "fold": 5,
+   "n_rows": 98905,
+   "n_pairs": 297,
+   "pairs_seen": 297,
+   "rows_seen": 0.8982963449775037
+  }
+ ],
+ "unseen_block": null,
+ "r2_mochi_train_rows": 0.3478779812657712,
+ "r2_mochi_heldout_rows": 0.3372718958842532,
+ "baseline_reference": 0.3457
+}

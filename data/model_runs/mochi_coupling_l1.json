@@ -1,0 +1,10 @@
+{
+ "A_no_coupling": 0.789322799556113,
+ "B_coupling_insample": 0.8218129215319515,
+ "C_coupling_heldout": 0.7713093933433747,
+ "published": 0.8108350310160848,
+ "epochs": 4000,
+ "l1": 0.01,
+ "coupling_abs_mean": 0.1705358773469925,
+ "coupling_abs_max": 9.334358215332031
+}

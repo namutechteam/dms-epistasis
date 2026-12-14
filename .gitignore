@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+data/fitness/
+data/mochi_fits/
+data/pdb/
+data/extra/
+data/tsuboyama_raw/
+data/doubledeepms_raw/

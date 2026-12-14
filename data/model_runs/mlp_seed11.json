@@ -1,0 +1,32 @@
+{
+ "args": {
+  "head": "mlp",
+  "folds": "1",
+  "hidden": 64,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "batch": 1024,
+  "max_epochs": 8,
+  "patience": 6,
+  "valid_fraction": 0.15,
+  "seed": 11,
+  "threads": 4,
+  "no_symmetry": false,
+  "no_sigma_weight": false,
+  "verbose": true,
+  "tag": ""
+ },
+ "results": [
+  {
+   "fold": 1,
+   "valid_r2": 0.1395543355983354,
+   "best_epoch": 8,
+   "test_r2": 0.15811879100874893,
+   "seconds": 64.52762380009517,
+   "n_test": 98889,
+   "n_parameters": 24513
+  }
+ ],
+ "mean": 0.15811879100874893,
+ "sd": 0.0
+}

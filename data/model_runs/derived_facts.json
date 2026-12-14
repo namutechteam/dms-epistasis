@@ -1,0 +1,196 @@
+{
+  "distance_definitions": {
+    "tsuboyama": [
+      {
+        "definition": "Ca-Ca",
+        "column": "d_ca",
+        "n": 665,
+        "pearson": -0.14266803309343903,
+        "spearman": -0.1083845644720724,
+        "gb1_pearson": -0.24808573234221484
+      },
+      {
+        "definition": "N-N",
+        "column": "d_nn",
+        "n": 665,
+        "pearson": -0.08661775230160607,
+        "spearman": -0.05164041657383446,
+        "gb1_pearson": -0.21413267780433823
+      },
+      {
+        "definition": "Minimum heavy atom",
+        "column": "d_min",
+        "n": 665,
+        "pearson": -0.061916685484860956,
+        "spearman": 0.1349144597083722,
+        "gb1_pearson": -0.2771967701937827
+      }
+    ],
+    "gb1": {
+      "d_ca_true": -0.24808573234221484,
+      "d_nn": -0.21413267780433823,
+      "d_min": -0.2771967701937827
+    },
+    "spearman_sign_flip": [
+      "Minimum heavy atom"
+    ]
+  },
+  "positions": {
+    "grb2": {
+      "Abundance": {
+        "positions": 55,
+        "pairs_observed": 1414,
+        "pairs_possible": 1485,
+        "completeness": 0.9521885521885521
+      },
+      "Binding": {
+        "positions": 57,
+        "pairs_observed": 1596,
+        "pairs_possible": 1596,
+        "completeness": 1.0
+      }
+    },
+    "tsuboyama": 1057,
+    "tsuboyama_reuse_mean": 1.2582781456953642,
+    "tsuboyama_reuse_median": 1.0,
+    "tsuboyama_reuse_max": 4,
+    "gb1": 55
+  },
+  "phenotypes": [
+    {
+      "name": "GB1 binding",
+      "criterion": -0.24808573234221484,
+      "resid_r2": 0.34570659820474736,
+      "pairs": 1485,
+      "positions": 55,
+      "density": 27.0
+    },
+    {
+      "name": "Tsuboyama stability",
+      "criterion": -0.14266803309343903,
+      "resid_r2": 0.1639072093157785,
+      "pairs": 665,
+      "positions": 1057,
+      "density": 0.6291390728476821
+    },
+    {
+      "name": "GRB2 binding",
+      "criterion": -0.12214293296154212,
+      "resid_r2": 0.031441309638274205,
+      "pairs": 1540,
+      "positions": 57,
+      "density": 27.017543859649123
+    },
+    {
+      "name": "GRB2 abundance",
+      "criterion": 0.08459997017387541,
+      "resid_r2": 0.005912626502761609,
+      "pairs": 1407,
+      "positions": 55,
+      "density": 25.581818181818182
+    }
+  ],
+  "ranking": {
+    "criterion": {
+      "spearman": -1.0,
+      "pearson": -0.8300969375590712,
+      "exact_p": 0.041666666666666664,
+      "permutations": 24
+    },
+    "pairs": {
+      "spearman": 0.0,
+      "pearson": -0.09338896103289705
+    },
+    "density": {
+      "spearman": 0.0,
+      "pearson": -0.08800133997786135
+    }
+  },
+  "strata": {
+    "at_hnet": 0.12782197459879543,
+    "at_dmutv": 0.14894329854466046,
+    "expected_from_pairs": 0.021121323945865023,
+    "observed": 0.04611618028963571,
+    "remainder": 0.02499485634377069,
+    "shuffle_sd": 0.024817689605356217,
+    "remainder_in_sd": 1.0071387281101394,
+    "share_explained": 0.4580024584258964
+  },
+  "axes": {
+    "intercept": -0.11478417520418084,
+    "log_pairs": 0.026742183913953707,
+    "log_domains": 0.01932183076383939,
+    "r2": 0.9916116322535649,
+    "r2_pairs_only": 0.8854267576383448,
+    "r2_domains_only": 0.7217054945521824,
+    "collinearity_on_curve": 0.9981505768754833,
+    "n_points": 8
+  },
+  "density_curve": {
+    "gb1": [
+      {
+        "pairs": 100,
+        "density": 1.8181818181818181,
+        "r2": 0.03266696751201911
+      },
+      {
+        "pairs": 265,
+        "density": 4.818181818181818,
+        "r2": 0.13545928469088792
+      },
+      {
+        "pairs": 400,
+        "density": 7.2727272727272725,
+        "r2": 0.19365053608501323
+      },
+      {
+        "pairs": 665,
+        "density": 12.090909090909092,
+        "r2": 0.25990226854474197
+      },
+      {
+        "pairs": 1000,
+        "density": 18.181818181818183,
+        "r2": 0.30555297310070706
+      },
+      {
+        "pairs": 1485,
+        "density": 27.0,
+        "r2": 0.34570659820474736
+      }
+    ],
+    "tsuboyama": [
+      {
+        "pairs": 100,
+        "density": 0.6291390728476821,
+        "r2": 0.09060355987468689
+      },
+      {
+        "pairs": 165,
+        "density": 0.6291390728476822,
+        "r2": 0.11530289596995495
+      },
+      {
+        "pairs": 265,
+        "density": 0.6291390728476822,
+        "r2": 0.13199500080840892
+      },
+      {
+        "pairs": 400,
+        "density": 0.6291390728476821,
+        "r2": 0.1472430176713374
+      },
+      {
+        "pairs": 530,
+        "density": 0.6291390728476822,
+        "r2": 0.15608447821261726
+      },
+      {
+        "pairs": 665,
+        "density": 0.6291390728476821,
+        "r2": 0.1639072093157785
+      }
+    ]
+  },
+  "density_ratio_at_665": 19.21818181818182
+}

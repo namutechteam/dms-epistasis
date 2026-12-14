@@ -1,0 +1,114 @@
+feature	scope	site	definition
+d_ca	Pair		Distance between the first heavy atom listed for each residue in the PDB file, which is the backbone nitrogen; see Methods
+d_min	Pair		Minimum heavy-atom distance between the two residues
+separation	Pair		Absolute difference of the two sequence positions
+rsasa_a	Site	A	Relative solvent-accessible surface area
+rsasa_b	Site	B	Relative solvent-accessible surface area
+depth_a	Site	A	Residue depth from the protein surface
+depth_b	Site	B	Residue depth from the protein surface
+iface_a	Site	A	Distance to the ligand interface
+iface_b	Site	B	Distance to the ligand interface
+ma_A	Site	A	Indicator for mutant amino acid A at site A
+ma_C	Site	A	Indicator for mutant amino acid C at site A
+ma_D	Site	A	Indicator for mutant amino acid D at site A
+ma_E	Site	A	Indicator for mutant amino acid E at site A
+ma_F	Site	A	Indicator for mutant amino acid F at site A
+ma_G	Site	A	Indicator for mutant amino acid G at site A
+ma_H	Site	A	Indicator for mutant amino acid H at site A
+ma_I	Site	A	Indicator for mutant amino acid I at site A
+ma_K	Site	A	Indicator for mutant amino acid K at site A
+ma_L	Site	A	Indicator for mutant amino acid L at site A
+ma_M	Site	A	Indicator for mutant amino acid M at site A
+ma_N	Site	A	Indicator for mutant amino acid N at site A
+ma_P	Site	A	Indicator for mutant amino acid P at site A
+ma_Q	Site	A	Indicator for mutant amino acid Q at site A
+ma_R	Site	A	Indicator for mutant amino acid R at site A
+ma_S	Site	A	Indicator for mutant amino acid S at site A
+ma_T	Site	A	Indicator for mutant amino acid T at site A
+ma_V	Site	A	Indicator for mutant amino acid V at site A
+ma_W	Site	A	Indicator for mutant amino acid W at site A
+ma_Y	Site	A	Indicator for mutant amino acid Y at site A
+mb_A	Site	B	Indicator for mutant amino acid A at site B
+mb_C	Site	B	Indicator for mutant amino acid C at site B
+mb_D	Site	B	Indicator for mutant amino acid D at site B
+mb_E	Site	B	Indicator for mutant amino acid E at site B
+mb_F	Site	B	Indicator for mutant amino acid F at site B
+mb_G	Site	B	Indicator for mutant amino acid G at site B
+mb_H	Site	B	Indicator for mutant amino acid H at site B
+mb_I	Site	B	Indicator for mutant amino acid I at site B
+mb_K	Site	B	Indicator for mutant amino acid K at site B
+mb_L	Site	B	Indicator for mutant amino acid L at site B
+mb_M	Site	B	Indicator for mutant amino acid M at site B
+mb_N	Site	B	Indicator for mutant amino acid N at site B
+mb_P	Site	B	Indicator for mutant amino acid P at site B
+mb_Q	Site	B	Indicator for mutant amino acid Q at site B
+mb_R	Site	B	Indicator for mutant amino acid R at site B
+mb_S	Site	B	Indicator for mutant amino acid S at site B
+mb_T	Site	B	Indicator for mutant amino acid T at site B
+mb_V	Site	B	Indicator for mutant amino acid V at site B
+mb_W	Site	B	Indicator for mutant amino acid W at site B
+mb_Y	Site	B	Indicator for mutant amino acid Y at site B
+wa_A	Site	A	Indicator for wild-type amino acid A at site A
+wa_C	Site	A	Indicator for wild-type amino acid C at site A
+wa_D	Site	A	Indicator for wild-type amino acid D at site A
+wa_E	Site	A	Indicator for wild-type amino acid E at site A
+wa_F	Site	A	Indicator for wild-type amino acid F at site A
+wa_G	Site	A	Indicator for wild-type amino acid G at site A
+wa_H	Site	A	Indicator for wild-type amino acid H at site A
+wa_I	Site	A	Indicator for wild-type amino acid I at site A
+wa_K	Site	A	Indicator for wild-type amino acid K at site A
+wa_L	Site	A	Indicator for wild-type amino acid L at site A
+wa_M	Site	A	Indicator for wild-type amino acid M at site A
+wa_N	Site	A	Indicator for wild-type amino acid N at site A
+wa_P	Site	A	Indicator for wild-type amino acid P at site A
+wa_Q	Site	A	Indicator for wild-type amino acid Q at site A
+wa_R	Site	A	Indicator for wild-type amino acid R at site A
+wa_S	Site	A	Indicator for wild-type amino acid S at site A
+wa_T	Site	A	Indicator for wild-type amino acid T at site A
+wa_V	Site	A	Indicator for wild-type amino acid V at site A
+wa_W	Site	A	Indicator for wild-type amino acid W at site A
+wa_Y	Site	A	Indicator for wild-type amino acid Y at site A
+wb_A	Site	B	Indicator for wild-type amino acid A at site B
+wb_C	Site	B	Indicator for wild-type amino acid C at site B
+wb_D	Site	B	Indicator for wild-type amino acid D at site B
+wb_E	Site	B	Indicator for wild-type amino acid E at site B
+wb_F	Site	B	Indicator for wild-type amino acid F at site B
+wb_G	Site	B	Indicator for wild-type amino acid G at site B
+wb_H	Site	B	Indicator for wild-type amino acid H at site B
+wb_I	Site	B	Indicator for wild-type amino acid I at site B
+wb_K	Site	B	Indicator for wild-type amino acid K at site B
+wb_L	Site	B	Indicator for wild-type amino acid L at site B
+wb_M	Site	B	Indicator for wild-type amino acid M at site B
+wb_N	Site	B	Indicator for wild-type amino acid N at site B
+wb_P	Site	B	Indicator for wild-type amino acid P at site B
+wb_Q	Site	B	Indicator for wild-type amino acid Q at site B
+wb_R	Site	B	Indicator for wild-type amino acid R at site B
+wb_S	Site	B	Indicator for wild-type amino acid S at site B
+wb_T	Site	B	Indicator for wild-type amino acid T at site B
+wb_V	Site	B	Indicator for wild-type amino acid V at site B
+wb_W	Site	B	Indicator for wild-type amino acid W at site B
+wb_Y	Site	B	Indicator for wild-type amino acid Y at site B
+dhydro_a	Site	A	Change in hydrophobicity on substitution
+dhydro_b	Site	B	Change in hydrophobicity on substitution
+dvolume_a	Site	A	Change in side-chain volume on substitution
+dvolume_b	Site	B	Change in side-chain volume on substitution
+dcharge_a	Site	A	Change in formal charge on substitution
+dcharge_b	Site	B	Change in formal charge on substitution
+f_a	Site	A	Measured single-mutant fitness (DiMSum)
+f_b	Site	B	Measured single-mutant fitness (DiMSum)
+additive_trait_folding	Pair		MoCHI folding latent trait of the double mutant
+additive_trait_binding	Pair		MoCHI binding latent trait of the double mutant
+foldx_a	Site	A	FoldX predicted ddG for the single substitution
+foldx_b	Site	B	FoldX predicted ddG for the single substitution
+foldx_sum	Derived		foldx_a + foldx_b
+foldx_max	Derived		max(foldx_a, foldx_b)
+eve_a	Site	A	EVE variant-effect score for the single substitution
+eve_b	Site	B	EVE variant-effect score for the single substitution
+eve_sum	Derived		eve_a + eve_b
+eve_min	Derived		min(eve_a, eve_b)
+cons_a	Site	A	Alignment conservation at the position
+cons_b	Site	B	Alignment conservation at the position
+freqmut_a	Site	A	Alignment frequency of the mutant amino acid
+freqmut_b	Site	B	Alignment frequency of the mutant amino acid
+freqwt_a	Site	A	Alignment frequency of the wild-type amino acid
+freqwt_b	Site	B	Alignment frequency of the wild-type amino acid
